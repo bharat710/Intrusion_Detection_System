@@ -1,4 +1,4 @@
-# Assignment3 Intrusion Detection System
+# Intrusion Detection System
 
 ## Overview
 
